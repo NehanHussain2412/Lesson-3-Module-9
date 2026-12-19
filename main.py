@@ -1,0 +1,13 @@
+import turtle
+screen=turtle.Screen()
+screen.bgcolor("red")
+screen.title("My class")
+board=turtle.Turtle()
+board.forward(100)
+board.left(90)
+board.forward(100)
+board.left(90)
+board.forward(100)
+board.left(90)
+board.forward(100)
+board.left(90)
